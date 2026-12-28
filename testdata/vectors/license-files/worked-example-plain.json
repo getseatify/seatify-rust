@@ -1,0 +1,54 @@
+{
+  "description": "This is the first worked example. It is for the whole license, and it has no trial field.",
+  "license_file": "-----BEGIN SEATIFY LICENSE FILE-----\neyJlbmMiOiJld29nSUNKdFpYUmhJam9nZXdvZ0lDQWdJbWx6YzNWbFpDSTZJQ0l5TURJMkxUQTVMVEV4\nVkRBNU9qTXdPakF3V2lJc0NpQWdJQ0FpWlhod2FYSjVJam9nSWpJd01qWXRNVEF0TVRGVU1EazZNekE2\nTURCYUlpd0tJQ0FnSUNKMGRHd2lPaUF5TlRreU1EQXdMQW9nSUNBZ0luTmpiM0JsSWpvZ2JuVnNiQW9n\nSUgwc0NpQWdJbXhwWTJWdWMyVWlPaUI3Q2lBZ0lDQWlhV1FpT2lBaU9XWXphekp0T0hFeGR6ZDROSFky\nYmlJc0NpQWdJQ0FpYm1GdFpTSTZJQ0pCWTIxbElFZHRZa2dnNG9DVUlESXdJSE5sWVhSeklpd0tJQ0Fn\nSUNKclpYbGZhR0Z6YUNJNklDSmhNVGd3T0daaVpHWmxOVEV5WTJRd04ySTJOekk0WlRRMk16QXlaamhr\nWlRJNE5HSmlZekpqWlRobVlqRmhaREF4TWpGaE5EaGxZbUl4T0RFMk5UWTJJaXdLSUNBZ0lDSmxlSEJw\nY21WelgyRjBJam9nSWpJd01qY3RNRE10TURGVU1EQTZNREE2TURCYUlpd0tJQ0FnSUNKaFkzUnBkbUYw\nWldSZllYUWlPaUFpTWpBeU5pMHdNeTB3TVZReE1Eb3hNam8wTlZvaUxBb2dJQ0FnSW5OMFlYUjFjeUk2\nSUNKaFkzUnBkbVVpTEFvZ0lDQWdJbVY0Y0dseVpXUWlPaUJtWVd4elpRb2dJSDBzQ2lBZ0lteHBiV2ww\nY3lJNklIc2dJbTFoZUY5a1pYWnBZMlZ6SWpvZ2JuVnNiQ3dnSW0xaGVGOXpaV0YwY3lJNklESXdMQ0Fp\nYldGNFgzQnliMk5sYzNObGN5STZJRzUxYkd3Z2ZTd0tJQ0FpWlc1MGFYUnNaVzFsYm5Seklqb2dXd29n\nSUNBZ2V5QWlZMjlrWlNJNklDSlFVazhpTENBaWJtRnRaU0k2SUNKUWNtOGdabVZoZEhWeVpYTWlJSDBz\nQ2lBZ0lDQjdJQ0pqYjJSbElqb2dJbEpGVUU5U1ZGTWlMQ0FpYm1GdFpTSTZJQ0pTWlhCdmNuUnBibWNp\nSUgwS0lDQmRMQW9nSUNKb1pXRnlkR0psWVhRaU9pQjdJQ0p5WlhGMWFYSmxaQ0k2SUdaaGJITmxMQ0Fp\nYVc1MFpYSjJZV3hmYzJWamIyNWtjeUk2SUc1MWJHd3NJQ0puY21GalpWOXpaV052Ym1Seklqb2diblZz\nYkNCOUxBb2dJQ0psZUhCcGNtRjBhVzl1SWpvZ2V5QWljM1J5WVhSbFoza2lPaUFpYTJWbGNGOWhZMk5s\nYzNNaUxDQWlaM0poWTJWZmNHVnlhVzlrWDNObFkyOXVaSE1pT2lBMk1EUTRNREFnZlFwOSIsInNpZyI6\nIno2b012Ym9JeDFHRHI5TUdkS3VIaHIxUTQ0NmR5NVBZRmxPemh3cFJlMktJUTYzM0pRVDY2RlZkU2xu\nZGJubU1iRlVEWTJHbHltNWlqSXdhbmdpNkN3PT0iLCJhbGciOiJiYXNlNjQrZWQyNTUxOSIsImtpZCI6\nInZxOG4zazdtMnA5d3g1cjEifQ==\n-----END SEATIFY LICENSE FILE-----\n",
+  "license_key": "7WHNM-3KQPX-9BTVC-D4RSG-2FEJY",
+  "signing_keys": {
+    "vq8n3k7m2p9wx5r1": "YaXSJ2pQkd0aEWxtVFIX2YR1IB9NqqPWKP8tTepgytY="
+  },
+  "algorithm": "plain",
+  "fingerprint": null,
+  "expected": {
+    "error": null,
+    "contents": {
+      "meta": {
+        "issued": "2026-09-11T09:30:00Z",
+        "expiry": "2026-10-11T09:30:00Z",
+        "ttl": 2592000,
+        "scope": null
+      },
+      "license": {
+        "id": "9f3k2m8q1w7x4v6n",
+        "name": "Acme GmbH — 20 seats",
+        "key_hash": "a1808fbdfe512cd07b6728e46302f8de284bbc2ce8fb1ad0121a48ebb1816566",
+        "expires_at": "2027-03-01T00:00:00Z",
+        "activated_at": "2026-03-01T10:12:45Z",
+        "status": "active",
+        "expired": false
+      },
+      "limits": {
+        "max_devices": null,
+        "max_seats": 20,
+        "max_processes": null
+      },
+      "entitlements": [
+        {
+          "code": "PRO",
+          "name": "Pro features"
+        },
+        {
+          "code": "REPORTS",
+          "name": "Reporting"
+        }
+      ],
+      "heartbeat": {
+        "required": false,
+        "interval_seconds": null,
+        "grace_seconds": null
+      },
+      "expiration": {
+        "strategy": "keep_access",
+        "grace_period_seconds": 604800
+      }
+    }
+  }
+}

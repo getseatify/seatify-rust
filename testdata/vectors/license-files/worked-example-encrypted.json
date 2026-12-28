@@ -1,0 +1,52 @@
+{
+  "description": "This is the second worked example. It is for one device, and it has no trial field.",
+  "license_file": "-----BEGIN SEATIFY LICENSE FILE-----\neyJlbmMiOiJyT3VUbzRsaUZoV25CckdMOXUrUmc4RWR4QkdXK3QxWFU1N051cXM2a252Z0ZEMzZzZEZ4\nckRlanNiZDIrN2czc3Zmb2NPZG5zaDV3NEZEc3hHK29qODhuU3F1TGsxN3FpdHVzWlVGOHV1cXk2RXNG\nNnhOb2QrNEpVSzlvNVROalpiQnV5alhBQjRnQmpidVlMZm5JMGZoaVBZWDM1WU05NFNSQ0MzRmZxRTMz\nNnBYdW1YNU93K2NFR0h2YXN1L3dLcWg2WVFISWU4SWNMdGM4c2ZJZ2k3TFJieXZhdmVyUzVCM01aTjJn\nQVBKbVR3KzVjcjdWb3preWg1Z09QUlpvLzJQZFNubVF2Qk1WR21JaklNQnI2YlRjc0h4YXljYmg1YzJU\nemt6cGd5RUtQdVN3eVRmSVluUzNIODd1WGIyK0gremc0V3d4cUdnc3VQTDB4b1JxQTZ0V1dhWVY3REI5\nQ1UwR044Yk0yd0NVTE5najZPb3UydU96QVBxYmlBOHFkUEJaNUdrTzdjWjNhTWM1Ti9LYmxLdlE5V0JX\nOTJaTm1lWU5IVDUySUlNS0ZOSWF5QWJFcWxBVW1iSS9wdDVLUGUyV3duSHk3dElEbmhLUUpPUi9FUSs0\nQzFlOVYyVi9DSWRYMXYzS2kzb0RqMFFJdHFTbXR6WHVtOTZZemI5TEtsMkZDWnN4UmJNdXJEdWhINkhG\nZExacTJUS3p5bDNuUGhxN09TUU14dThtUlQ0RHhPZVpHeVJIdGJEMEVlY0xwNFZxY2lwMk94UnVYNXRn\naElCZ1g4SktDcGtNaWZHaWdjRTZiZlA2aU9nRXh5MkJvOXovQ0V2S2NyazhLTFhBaklPdTBZaUtHa0Zn\nRXBWa3pzK2tVOW1pd3VVUXQxOVJRSGJDNUhvWnRUcUhydU5YWmRoYnNrUTNqVm80aWsvQmgwaUpmMWdK\ncUs0ZkFXdE9UMSt2RE5zOWJhSzhZMDNlVzJ4NDJTU1ZNZkhtWk12K1pzZDF0a2dvWDhpa2hQb3NVU09U\nc1VrS09zUUlsaXpDQm1VL2M5eWo0WFpvbVZsaVlMbUk3M2pLQWRSQXBteWJzTkk3YTFXRW1aSzczb3RF\nR0FkRUtuREV6Z2ZueW1rS0Fpb00wb3BWSWxwN2tsM3NaR1d4c2YxNzlHRGthWjlsOWc5TW1KLzY4UWhZ\nS0Y4Vjg4dUZMN2NBN1hKdUpueFVSSHlRcUlOQlBHYzg2QjkyZHlkWENtaExxQWsyaWJsNmZPejZtYWtJ\nSkpPZStpd3NXeHdPRWdCS20rK1ZURnJnakFDZFNjZ0dudmVJNnc2SlVNYlFCNVdKc1h0Ullud3NXVFlm\nUDdqL1hZaGdCNCt4eWtvNlJJWFlzbFBqSXJCOXNTWWVYQnJVTGoveVV0QVkzbHIwVnZDbzFXN0RrUENT\nLnRMTUJnZ1A4NlAySVpUWWUuWWI2eHRmMEZ5MTc1cHBtTmY2Z2gvUT09Iiwic2lnIjoiSDFWdDVMMFNK\nUXJ4dGQ2V2xsZy9tRnpsWlNvcDN4YXA3a3pUdjlZNGl5MjQrN0RBOVhUSERFa3hFKzRVYjN1OHpuNUE1\ncGZoN1FMOEdkRnYzN2NJQWc9PSIsImFsZyI6ImFlcy0yNTYtZ2NtK2VkMjU1MTkiLCJraWQiOiJ2cThu\nM2s3bTJwOXd4NXIxIn0=\n-----END SEATIFY LICENSE FILE-----\n",
+  "license_key": "XGT82-WMHKD-4NPRV-C7QSF-J3BYZ",
+  "signing_keys": {
+    "vq8n3k7m2p9wx5r1": "YaXSJ2pQkd0aEWxtVFIX2YR1IB9NqqPWKP8tTepgytY="
+  },
+  "algorithm": "encrypted",
+  "fingerprint": "5F4DCC3B-9A2E-4F1C-B2D3-8E7A6C5B4D3A",
+  "expected": {
+    "error": null,
+    "contents": {
+      "meta": {
+        "issued": "2026-09-11T09:30:00Z",
+        "expiry": "2026-09-18T09:30:00Z",
+        "ttl": 604800,
+        "scope": {
+          "fingerprint_hash": "862d2d33dba8dfff721f2d40addc8540e7ff2e5cfd9c50d97d291b0a130d5c77"
+        }
+      },
+      "license": {
+        "id": "c2w9r4t7y1u8i5o3",
+        "name": null,
+        "key_hash": "e686361807e08ad39db48df6d622e36389ef2eeb5b5b6884c96c74660e64c17c",
+        "expires_at": "2026-12-01T00:00:00Z",
+        "activated_at": "2026-06-14T08:03:21Z",
+        "status": "active",
+        "expired": false
+      },
+      "limits": {
+        "max_devices": 3,
+        "max_seats": null,
+        "max_processes": null
+      },
+      "entitlements": [
+        {
+          "code": "PRO",
+          "name": "Pro features"
+        }
+      ],
+      "heartbeat": {
+        "required": true,
+        "interval_seconds": 600,
+        "grace_seconds": 300
+      },
+      "expiration": {
+        "strategy": "expire",
+        "grace_period_seconds": null
+      }
+    }
+  }
+}

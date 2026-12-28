@@ -1,0 +1,9 @@
+{
+  "description": "macOS returns the UUID in upper case, and the SDK does not change it.",
+  "platform": "darwin",
+  "hardware_id": "9C1F0A52-3B7E-5D84-A6C0-1E2F3D4B5A69",
+  "expected": {
+    "error": null,
+    "fingerprint": "f098cc7b7147f01032ee69ded512de3da76df14dfcd5304678c85ab95d6025a2"
+  }
+}

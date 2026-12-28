@@ -1,0 +1,9 @@
+{
+  "description": "The registry has the GUID in upper case, and the SDK does not change it.",
+  "platform": "windows",
+  "hardware_id": "4F8E2B7C-61D3-4A95-B0E8-7C5A9D1F3E26",
+  "expected": {
+    "error": null,
+    "fingerprint": "209ed7648940a6728bf1a5b27d4e473b580d1b652fb867a1261117e94f24f145"
+  }
+}

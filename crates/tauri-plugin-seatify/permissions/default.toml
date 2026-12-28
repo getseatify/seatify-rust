@@ -1,0 +1,15 @@
+"$schema" = "schemas/schema.json"
+
+[default]
+description = """
+A window can read the state of the license and follow its changes. The state never contains the license key or the
+user.
+
+A window needs its own permission for each action, such as `seatify:allow-activate`.
+"""
+permissions = [
+  "allow-get-state",
+  "allow-subscribe",
+  "allow-unsubscribe",
+  "allow-notify-network-available",
+]

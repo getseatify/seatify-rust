@@ -1,0 +1,57 @@
+{
+  "description": "The file is for one device, and it opens on that device.",
+  "license_file": "-----BEGIN SEATIFY LICENSE FILE-----\neyJlbmMiOiJtb2hQd0xraXBFZG5nMWk3UnhiTVJTZ0NTT3VVTVhwN1h1ak9CWTFSNWVGcElNWllYa0d3\neUJpNE9GOVhmVm9xVVBxcXRmOUQvMDdBd3pyK09NL0ZoRnMydzNQSUk5bGRCdC96ZGlIRnRYcnA0d0xP\nMWkyS0tGWGFWazZFbG1kMnM1elJ6ZkcyM09jUUtpdWFYS0VwdDVPV1h5dzBqQUtpQkQyQnE2WktHYUlR\nSmk1U1hRY3RuYWpoQnhQeUJCVjZNdzdnbExWcFMxazYveWlnUENCYzFzbTdpWlBVNG9VZlNoRGZQRWlw\nN3IvZURRbFpHRGxrNkdMRy9iUEcxY1dKbEZBTDlxSk9Oenpibjk4TWNYYUd1RUFMcndCYmFEZHRaS1Fs\nWTNhNEhEK0dOMWlSZGVqT2diazJRbmxEZVNVVmNDV3hrQis2Mk1VcDdFQytuWmNvRUFCaWxydzNjemZs\nS1hGMTNCMG5ZNE1rMzk1OUhoQXp4NTlZNXlDOWF3ekkydktrS2d4WWxRZEFLNWJhM1ZDbjFlQVdpOU1O\nUUhZVVpwRWF3d3NtZnljTi9FdTFuQ1dXWjBTT3VobVNlZ1pva3A0d05YTmVaeGRIMUh6K0gwcmxSYUFD\nUi9iOW84WkovTUlCZ29JcEZQMk1zaWVlV1NoelBTb1BmMzVtaEJkdENEbytiZ2J3UExKajltMUpsaEMy\nOTA1THZqVTA3VzNuaXlEdkcyQTRJV05sS3NTWjNhQkdEUklqSFIvMTkveGJnc2FTVDZWNlVFV3ZFK1BE\nWWEzalo0alkxRGZ5OHlQNzF1TldVanBzK01QQUZSaDhyN2tzVDhncjZuSDNJV0lVNjFtcFp3MCt0WCtH\nRlhQbmZYY0FGNXlqakVIL3dsVmpRdVQxUnVhdUErd2VXNW1jd0JUZHhwc21kTCtSZWphSkdDN3FlNjNs\nRmJDNGNHM0RoQW9oNzRQRThieERCb3lHM3UwTVFraG9hZjEveVJlc3B5ckhRWnYyWG9wMzVadEdwNVpw\nKzdpY1JndHlRZHUyeGVBK0pZSU9mMWYwSWkwZGVOMUdKaGU2TEJiM2RUdTRBaXN3Rk5ac0psOTg3aW1w\nbDkrRG9GcCtJeGtoSVBMaU1CRDA4K2pnOHVnNFV3OHBPY0VuWTlvMmhBK3MzUXNMUDcrYTc5NXRZRXVZ\nbGNpMjkxVU9aME9IODg1Rkl0TnFvQ2F4SmcwWW5GRW42dzlpNlFhdVl2a3lHejNNSXZUTFA3VmFhbVMr\nZk5hQTBQSDB2TU5BTVcyWlovRGp3M21zOEVtMzZ5d25KMmk1Mzl3PS5TM3I3ZEN2MzhmZEJiYlc3Lmk2\nYzVycEJQYklDckhRcDF5by9mUHc9PSIsInNpZyI6IldNVGVkTi9GTWxuUDQ3RTB4YkNYN09abGhCOVk5\nKzBQT3NqM0gvUERkd0N2Qm01MlRnNVNoTHJiL3ZYVEIwMDY4VGxUSTBuZkp6QmxjSU1KZUNOK0RRPT0i\nLCJhbGciOiJhZXMtMjU2LWdjbStlZDI1NTE5Iiwia2lkIjoidGVzdGtleTAwMDAwMDAwMSJ9\n-----END SEATIFY LICENSE FILE-----\n",
+  "license_key": "ATLAS-7AB34-BAMJ7-SB9H4-QXJTT",
+  "signing_keys": {
+    "testkey000000001": "H191go886IAAznEPyOfPS90AWePb7/cseLHAxTud7wE="
+  },
+  "algorithm": "encrypted",
+  "fingerprint": "seatify-test-data-device",
+  "expected": {
+    "error": null,
+    "contents": {
+      "meta": {
+        "issued": "2027-01-15T08:00:00Z",
+        "expiry": "2027-02-14T08:00:00Z",
+        "ttl": 2592000,
+        "scope": {
+          "fingerprint_hash": "34a16723ce98f0ac37a29e00a630e5d7d41ae7a9c64035089c817ce62f3488db"
+        }
+      },
+      "license": {
+        "id": "lic0000000000001",
+        "name": "Atlas Desktop",
+        "key_hash": "6b6ef46aa586aa8f158ed4aa31df41227eca1570ca2289ed91aec5d9062075f7",
+        "expires_at": "2027-06-01T00:00:00Z",
+        "activated_at": "2026-01-29T01:41:17Z",
+        "status": "active",
+        "expired": false,
+        "trial": false
+      },
+      "limits": {
+        "max_devices": 6,
+        "max_seats": null,
+        "max_processes": 1
+      },
+      "entitlements": [
+        {
+          "code": "API_ACCESS",
+          "name": "API Access"
+        },
+        {
+          "code": "AUDIT_LOG",
+          "name": "Audit Log"
+        }
+      ],
+      "heartbeat": {
+        "required": false,
+        "interval_seconds": null,
+        "grace_seconds": null
+      },
+      "expiration": {
+        "strategy": "expire",
+        "grace_period_seconds": null
+      }
+    }
+  }
+}

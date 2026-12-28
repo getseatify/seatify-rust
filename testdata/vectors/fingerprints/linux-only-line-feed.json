@@ -1,0 +1,9 @@
+{
+  "description": "The file has a line feed and no ID.",
+  "platform": "linux",
+  "hardware_id": "\n",
+  "expected": {
+    "error": "fingerprintUnavailable",
+    "fingerprint": null
+  }
+}

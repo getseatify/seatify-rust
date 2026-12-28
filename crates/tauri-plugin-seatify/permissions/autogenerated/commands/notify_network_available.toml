@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-notify-network-available"
+description = "Enables the notify_network_available command without any pre-configured scope."
+commands.allow = ["notify_network_available"]
+
+[[permission]]
+identifier = "deny-notify-network-available"
+description = "Denies the notify_network_available command without any pre-configured scope."
+commands.deny = ["notify_network_available"]

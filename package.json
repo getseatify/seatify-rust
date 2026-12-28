@@ -1,0 +1,12 @@
+{
+  "name": "seatify-rust",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.34.10",
+  "scripts": {
+    "build": "pnpm --filter @seatify/tauri run build",
+    "check": "pnpm --filter @seatify/tauri run check",
+    "check:examples": "pnpm --filter seatify-example-tauri run check",
+    "test": "pnpm --filter @seatify/tauri run test"
+  }
+}

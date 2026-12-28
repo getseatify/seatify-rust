@@ -1,0 +1,9 @@
+{
+  "description": "The registry value is empty.",
+  "platform": "windows",
+  "hardware_id": "",
+  "expected": {
+    "error": "fingerprintUnavailable",
+    "fingerprint": null
+  }
+}

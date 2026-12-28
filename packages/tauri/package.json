@@ -1,0 +1,46 @@
+{
+  "name": "@seatify/tauri",
+  "version": "0.1.0",
+  "description": "Add license keys, trials and update checks to a Tauri app with Seatify.",
+  "keywords": [
+    "seatify",
+    "license",
+    "license-key",
+    "licensing",
+    "software-licensing",
+    "trial",
+    "tauri",
+    "tauri-plugin"
+  ],
+  "license": "MIT",
+  "homepage": "https://seatify.dev",
+  "bugs": "https://github.com/getseatify/seatify-rust/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/getseatify/seatify-rust.git",
+    "directory": "packages/tauri"
+  },
+  "type": "module",
+  "types": "./dist/index.d.mts",
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsdown",
+    "check": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.0.0"
+  },
+  "devDependencies": {
+    "tsdown": "^0.23.13",
+    "typescript": "^7.1.0",
+    "vitest": "^5.1.0"
+  }
+}

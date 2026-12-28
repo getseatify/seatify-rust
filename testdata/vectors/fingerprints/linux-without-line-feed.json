@@ -1,0 +1,9 @@
+{
+  "description": "The file has no line feed, and the fingerprint is the same as with a line feed.",
+  "platform": "linux",
+  "hardware_id": "b7d04c1e5f2a4938860d3e9a7c15f2b4",
+  "expected": {
+    "error": null,
+    "fingerprint": "ad719799f0f02be3b49a8d85cea41ef54e91bb90732fe2f2ba9ec7276d2500f1"
+  }
+}

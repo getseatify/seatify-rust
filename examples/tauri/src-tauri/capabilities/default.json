@@ -1,0 +1,11 @@
+{
+  "identifier": "default",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "seatify:default",
+    "seatify:allow-activate",
+    "seatify:allow-start-trial",
+    "seatify:allow-release"
+  ]
+}

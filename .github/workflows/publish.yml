@@ -1,0 +1,75 @@
+name: Publish
+
+# Run this workflow on the tag of the release. The environments crates-io and npm ask for an approval.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  crates:
+    if: github.ref_type == 'tag'
+    runs-on: ubuntu-latest
+    environment: crates-io
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install Rust
+        run: rustup toolchain install stable --profile minimal
+
+      - name: Install the libraries of Tauri
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes libwebkit2gtk-4.1-dev
+
+      - name: Compare the versions with the tag
+        run: |
+          for crate in seatify tauri-plugin-seatify; do
+            test "$(cargo pkgid --locked -p "$crate" | sed 's/.*[#@]//')" = "$GITHUB_REF_NAME"
+          done
+
+      - name: Test
+        run: cargo test --locked
+
+      - uses: rust-lang/crates-io-auth-action@v1
+        id: auth
+
+      - name: Publish
+        run: cargo publish --locked -p seatify -p tauri-plugin-seatify
+        env:
+          CARGO_REGISTRY_TOKEN: ${{ steps.auth.outputs.token }}
+
+  npm:
+    needs: crates
+    runs-on: ubuntu-latest
+    environment: npm
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: pnpm/action-setup@v6
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+          package-manager-cache: false
+
+      - name: Compare the version with the tag
+        run: test "$(node -p "require('./packages/tauri/package.json').version")" = "$GITHUB_REF_NAME"
+
+      - name: Install the dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Test
+        run: pnpm check && pnpm test
+
+      - name: Build
+        run: pnpm build
+
+      - name: Pack
+        run: pnpm --dir packages/tauri pack --out "$RUNNER_TEMP/tauri.tgz"
+
+      - name: Publish
+        run: npm publish "$RUNNER_TEMP/tauri.tgz" --access public

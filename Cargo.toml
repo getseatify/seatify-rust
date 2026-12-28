@@ -1,0 +1,17 @@
+[workspace]
+resolver = "3"
+members = ["crates/*", "examples/rust", "examples/tauri/src-tauri"]
+# The example app turns on more features of Tauri, and the tests of the plugin then do not start on Windows.
+default-members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.92"
+license = "MIT"
+homepage = "https://seatify.dev"
+repository = "https://github.com/getseatify/seatify-rust"
+
+[workspace.lints.rust]
+missing_docs = "warn"
+unsafe_op_in_unsafe_fn = "warn"

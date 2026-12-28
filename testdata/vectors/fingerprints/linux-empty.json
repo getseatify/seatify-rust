@@ -1,0 +1,9 @@
+{
+  "description": "The file is empty. A container image often has such a file.",
+  "platform": "linux",
+  "hardware_id": "",
+  "expected": {
+    "error": "fingerprintUnavailable",
+    "fingerprint": null
+  }
+}

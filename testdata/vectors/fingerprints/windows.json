@@ -1,0 +1,9 @@
+{
+  "description": "Windows usually stores the GUID in lower case and without braces.",
+  "platform": "windows",
+  "hardware_id": "4f8e2b7c-61d3-4a95-b0e8-7c5a9d1f3e26",
+  "expected": {
+    "error": null,
+    "fingerprint": "10e0e2431061f6894f630e8ce8995e1d515e3cb0f4b4baf9c8baa1fd2a6cde47"
+  }
+}

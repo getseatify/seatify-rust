@@ -1,0 +1,14 @@
+{
+  "description": "The signature is right, but the file names an algorithm that does not exist.",
+  "license_file": "-----BEGIN SEATIFY LICENSE FILE-----\neyJlbmMiOiJleUp0WlhSaElqcDdJbWx6YzNWbFpDSTZJakl3TWpjdE1ERXRNVFZVTURnNk1EQTZNREJh\nSWl3aVpYaHdhWEo1SWpvaU1qQXlOeTB3TWkweE5GUXdPRG93TURvd01Gb2lMQ0owZEd3aU9qSTFPVEl3\nTURBc0luTmpiM0JsSWpwdWRXeHNmU3dpYkdsalpXNXpaU0k2ZXlKcFpDSTZJbXhwWXpBd01EQXdNREF3\nTURBd01ERWlMQ0p1WVcxbElqb2lRWFJzWVhNZ1JHVnphM1J2Y0NJc0ltdGxlVjlvWVhOb0lqb2lObUky\nWldZME5tRmhOVGcyWVdFNFpqRTFPR1ZrTkdGaE16RmtaalF4TWpJM1pXTmhNVFUzTUdOaE1qSTRPV1Zr\nT1RGaFpXTTFaRGt3TmpJd056Vm1OeUlzSW1WNGNHbHlaWE5mWVhRaU9pSXlNREkzTFRBMkxUQXhWREF3\nT2pBd09qQXdXaUlzSW1GamRHbDJZWFJsWkY5aGRDSTZJakl3TWpZdE1ERXRNamxVTURFNk5ERTZNVGRh\nSWl3aWMzUmhkSFZ6SWpvaVlXTjBhWFpsSWl3aVpYaHdhWEpsWkNJNlptRnNjMlVzSW5SeWFXRnNJanBt\nWVd4elpYMHNJbXhwYldsMGN5STZleUp0WVhoZlpHVjJhV05sY3lJNk5pd2liV0Y0WDNObFlYUnpJanB1\nZFd4c0xDSnRZWGhmY0hKdlkyVnpjMlZ6SWpveGZTd2laVzUwYVhSc1pXMWxiblJ6SWpwYmV5SmpiMlJs\nSWpvaVFWQkpYMEZEUTBWVFV5SXNJbTVoYldVaU9pSkJVRWtnUVdOalpYTnpJbjBzZXlKamIyUmxJam9p\nUVZWRVNWUmZURTlISWl3aWJtRnRaU0k2SWtGMVpHbDBJRXh2WnlKOVhTd2lhR1ZoY25SaVpXRjBJanA3\nSW5KbGNYVnBjbVZrSWpwbVlXeHpaU3dpYVc1MFpYSjJZV3hmYzJWamIyNWtjeUk2Ym5Wc2JDd2laM0po\nWTJWZmMyVmpiMjVrY3lJNmJuVnNiSDBzSW1WNGNHbHlZWFJwYjI0aU9uc2ljM1J5WVhSbFoza2lPaUps\nZUhCcGNtVWlMQ0puY21GalpWOXdaWEpwYjJSZmMyVmpiMjVrY3lJNmJuVnNiSDE5Iiwic2lnIjoibHYr\nOUVzaFJUbmJYckdwNys4L3ZDcFFJTVVvaDJYQ3B5R0VhbUJUMEkvLzBkak5rV0oxUDhoMXBTSWk0K0hL\neVBVbkh0ZkU4ZWJ1eWd6aStTcC9YQWc9PSIsImFsZyI6ImJhc2U2NCtub25lIiwia2lkIjoidGVzdGtl\neTAwMDAwMDAwMSJ9\n-----END SEATIFY LICENSE FILE-----\n",
+  "license_key": "ATLAS-7AB34-BAMJ7-SB9H4-QXJTT",
+  "signing_keys": {
+    "testkey000000001": "H191go886IAAznEPyOfPS90AWePb7/cseLHAxTud7wE="
+  },
+  "algorithm": "plain",
+  "fingerprint": "seatify-test-data-device",
+  "expected": {
+    "error": "invalidLicenseFile",
+    "contents": null
+  }
+}

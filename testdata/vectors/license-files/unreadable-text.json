@@ -1,0 +1,14 @@
+{
+  "description": "The text is not a license file.",
+  "license_file": "not a license file",
+  "license_key": "ATLAS-7AB34-BAMJ7-SB9H4-QXJTT",
+  "signing_keys": {
+    "testkey000000001": "H191go886IAAznEPyOfPS90AWePb7/cseLHAxTud7wE="
+  },
+  "algorithm": "plain",
+  "fingerprint": "seatify-test-data-device",
+  "expected": {
+    "error": "invalidLicenseFile",
+    "contents": null
+  }
+}

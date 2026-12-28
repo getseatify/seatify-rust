@@ -1,0 +1,29 @@
+{
+  "description": "The answer has no date.",
+  "request": {
+    "method": "GET",
+    "url": "https://license.seatify.test/v1/ping",
+    "publishable_key": "sfy_pk_testdata0000000000000000",
+    "signing_key_id": "testkey000000001",
+    "nonce": "5b0c2f0e-6a3d-4c55-9c1e-2f7a8d4b6e10",
+    "body": null
+  },
+  "signing_keys": {
+    "oldkey0000000001": "B+85xxYDX/J+0PwM6Xv5b2ZbV9plHRnzz4GlENTk6j4=",
+    "testkey000000001": "H191go886IAAznEPyOfPS90AWePb7/cseLHAxTud7wE="
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "digest": "sha-256=2USW2xgncOE0zWph3AAnTem33C9oTiu+zBqvEWhj9j4=",
+      "seatify-nonce": "5b0c2f0e-6a3d-4c55-9c1e-2f7a8d4b6e10",
+      "seatify-signature": "keyid=\"testkey000000001\", algorithm=\"ed25519\", signature=\"XxHc1HS5DhfAHzB6AC4OjSSQubFYkzfKjjQ0nHx/UCoOkWdjIPDkZlvNt+VLs7r0TGMdhP5/WlA1M9WsudGEDA==\", headers=\"(request-target) host date digest seatify-nonce\""
+    },
+    "body": "{\"message\":\"pong\",\"api\":\"license\",\"product\":{\"id\":\"y7gpv08uebd0aqsn\",\"name\":\"Atlas Server\",\"code\":\"ATLAS\"}}\n"
+  },
+  "expected": {
+    "error": "invalidSignature",
+    "signed_at": null
+  }
+}

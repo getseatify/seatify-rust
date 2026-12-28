@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-stored-license"
+description = "Enables the stored_license command without any pre-configured scope."
+commands.allow = ["stored_license"]
+
+[[permission]]
+identifier = "deny-stored-license"
+description = "Denies the stored_license command without any pre-configured scope."
+commands.deny = ["stored_license"]

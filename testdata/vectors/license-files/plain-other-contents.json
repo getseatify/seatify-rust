@@ -1,0 +1,14 @@
+{
+  "description": "The signature is right, but the contents are not the contents of a license file.",
+  "license_file": "-----BEGIN SEATIFY LICENSE FILE-----\neyJlbmMiOiJlMzA9Iiwic2lnIjoicVZ0QnpEcm5DUENZL3gwSG1VYnJmbS9VWVVtdVRuUWQ3dVdObkxx\ndjJaVXhoSHlLVzRaUXlZTDBuWURmTUVGamd1ZkxnOVBFSmFoSFpiRnZvV2lUREE9PSIsImFsZyI6ImJh\nc2U2NCtlZDI1NTE5Iiwia2lkIjoidGVzdGtleTAwMDAwMDAwMSJ9\n-----END SEATIFY LICENSE FILE-----\n",
+  "license_key": "ATLAS-7AB34-BAMJ7-SB9H4-QXJTT",
+  "signing_keys": {
+    "testkey000000001": "H191go886IAAznEPyOfPS90AWePb7/cseLHAxTud7wE="
+  },
+  "algorithm": "plain",
+  "fingerprint": "seatify-test-data-device",
+  "expected": {
+    "error": "invalidLicenseFile",
+    "contents": null
+  }
+}

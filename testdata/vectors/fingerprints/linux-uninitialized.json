@@ -1,0 +1,9 @@
+{
+  "description": "The image has not started for the first time, so systemd has not created an ID yet.",
+  "platform": "linux",
+  "hardware_id": "uninitialized\n",
+  "expected": {
+    "error": "fingerprintUnavailable",
+    "fingerprint": null
+  }
+}

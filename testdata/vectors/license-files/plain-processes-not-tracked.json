@@ -1,0 +1,60 @@
+{
+  "description": "The policy does not track processes, but the license has a process limit.",
+  "license_file": "-----BEGIN SEATIFY LICENSE FILE-----\neyJlbmMiOiJleUp0WlhSaElqcDdJbWx6YzNWbFpDSTZJakl3TWpjdE1ERXRNVFZVTURnNk1EQTZNREJh\nSWl3aVpYaHdhWEo1SWpvaU1qQXlOeTB3TWkweE5GUXdPRG93TURvd01Gb2lMQ0owZEd3aU9qSTFPVEl3\nTURBc0luTmpiM0JsSWpwdWRXeHNmU3dpYkdsalpXNXpaU0k2ZXlKcFpDSTZJbXhwWXpBd01EQXdNREF3\nTURBd01ERWlMQ0p1WVcxbElqb2lRWFJzWVhNZ1JHVnphM1J2Y0NJc0ltdGxlVjlvWVhOb0lqb2lObUky\nWldZME5tRmhOVGcyWVdFNFpqRTFPR1ZrTkdGaE16RmtaalF4TWpJM1pXTmhNVFUzTUdOaE1qSTRPV1Zr\nT1RGaFpXTTFaRGt3TmpJd056Vm1OeUlzSW1WNGNHbHlaWE5mWVhRaU9pSXlNREkzTFRBMkxUQXhWREF3\nT2pBd09qQXdXaUlzSW1GamRHbDJZWFJsWkY5aGRDSTZJakl3TWpZdE1ERXRNamxVTURFNk5ERTZNVGRh\nSWl3aWMzUmhkSFZ6SWpvaVlXTjBhWFpsSWl3aVpYaHdhWEpsWkNJNlptRnNjMlVzSW5SeWFXRnNJanBt\nWVd4elpYMHNJbXhwYldsMGN5STZleUp0WVhoZlpHVjJhV05sY3lJNk5pd2liV0Y0WDNObFlYUnpJanB1\nZFd4c0xDSnRZWGhmY0hKdlkyVnpjMlZ6SWpveGZTd2laVzUwYVhSc1pXMWxiblJ6SWpwYmV5SmpiMlJs\nSWpvaVFWQkpYMEZEUTBWVFV5SXNJbTVoYldVaU9pSkJVRWtnUVdOalpYTnpJbjBzZXlKamIyUmxJam9p\nUVZWRVNWUmZURTlISWl3aWJtRnRaU0k2SWtGMVpHbDBJRXh2WnlKOVhTd2lhR1ZoY25SaVpXRjBJanA3\nSW5KbGNYVnBjbVZrSWpwbVlXeHpaU3dpYVc1MFpYSjJZV3hmYzJWamIyNWtjeUk2Ym5Wc2JDd2laM0po\nWTJWZmMyVmpiMjVrY3lJNmJuVnNiSDBzSW5CeWIyTmxjM05mYUdWaGNuUmlaV0YwSWpwN0luUnlZV05y\nWldRaU9tWmhiSE5sTENKcGJuUmxjblpoYkY5elpXTnZibVJ6SWpwdWRXeHNMQ0puY21GalpWOXpaV052\nYm1SeklqcHVkV3hzZlN3aVpYaHdhWEpoZEdsdmJpSTZleUp6ZEhKaGRHVm5lU0k2SW1WNGNHbHlaU0lz\nSW1keVlXTmxYM0JsY21sdlpGOXpaV052Ym1SeklqcHVkV3hzZlgwPSIsInNpZyI6Ik96RC9oQkYwajF1\neGtSajVpREpLNmUzeHA2QTNHOTJLaWVJK0sveHV3bHlraU9wN1FjU2xBSEhwemh0SE5uVE9FSW9hSm5Q\nVVEyNzdkalBUZmY4T0JRPT0iLCJhbGciOiJiYXNlNjQrZWQyNTUxOSIsImtpZCI6InRlc3RrZXkwMDAw\nMDAwMDEifQ==\n-----END SEATIFY LICENSE FILE-----\n",
+  "license_key": "ATLAS-7AB34-BAMJ7-SB9H4-QXJTT",
+  "signing_keys": {
+    "testkey000000001": "H191go886IAAznEPyOfPS90AWePb7/cseLHAxTud7wE="
+  },
+  "algorithm": "plain",
+  "fingerprint": null,
+  "expected": {
+    "error": null,
+    "contents": {
+      "meta": {
+        "issued": "2027-01-15T08:00:00Z",
+        "expiry": "2027-02-14T08:00:00Z",
+        "ttl": 2592000,
+        "scope": null
+      },
+      "license": {
+        "id": "lic0000000000001",
+        "name": "Atlas Desktop",
+        "key_hash": "6b6ef46aa586aa8f158ed4aa31df41227eca1570ca2289ed91aec5d9062075f7",
+        "expires_at": "2027-06-01T00:00:00Z",
+        "activated_at": "2026-01-29T01:41:17Z",
+        "status": "active",
+        "expired": false,
+        "trial": false
+      },
+      "limits": {
+        "max_devices": 6,
+        "max_seats": null,
+        "max_processes": 1
+      },
+      "entitlements": [
+        {
+          "code": "API_ACCESS",
+          "name": "API Access"
+        },
+        {
+          "code": "AUDIT_LOG",
+          "name": "Audit Log"
+        }
+      ],
+      "heartbeat": {
+        "required": false,
+        "interval_seconds": null,
+        "grace_seconds": null
+      },
+      "process_heartbeat": {
+        "tracked": false,
+        "interval_seconds": null,
+        "grace_seconds": null
+      },
+      "expiration": {
+        "strategy": "expire",
+        "grace_period_seconds": null
+      }
+    }
+  }
+}
