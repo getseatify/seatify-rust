@@ -51,7 +51,7 @@ pub struct LicenseCheck {
     pub process_heartbeat: Option<ProcessHeartbeatSettings>,
 
     /// The date on which the License API signed the answer. You can store it as the latest time that the
-    /// application has seen.
+    /// application has read.
     pub signed_at: OffsetDateTime,
 }
 

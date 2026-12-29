@@ -104,7 +104,7 @@ pub struct LicenseFileLicense {
     pub trial: bool,
 }
 
-/// The rules that decide what happens after the expiry date of the license.
+/// The rules that define what happens after the expiry date of the license.
 #[derive(Clone, Debug, PartialEq, Eq, Deserialize)]
 #[non_exhaustive]
 pub struct LicenseFileExpiration {
@@ -122,9 +122,9 @@ pub struct LicenseFileExpiration {
 }
 
 open_enum! {
-    /// The After expiry rule of a policy. The rule decides whether an expired license can still be used.
+    /// The After expiry rule of a policy. The rule defines whether an expired license can still be used.
     ///
-    /// The SDK handles a rule that it does not know like [`Expire`](Self::Expire).
+    /// The SDK handles an unknown rule like [`Expire`](Self::Expire).
     ExpirationStrategy {
         /// An expired license cannot be used.
         Expire = "expire",
@@ -157,7 +157,7 @@ pub struct LicenseFileCheck {
     /// It is [`LicenseReason::Expired`] when `valid` is `false`. It is `None` when `valid` is `true`.
     pub reason: Option<LicenseReason>,
 
-    /// The latest time that the application has seen. Store it, and pass it to the next check.
+    /// The latest time that the application has read. Store it, and pass it to the next check.
     pub latest_seen_at: OffsetDateTime,
 }
 

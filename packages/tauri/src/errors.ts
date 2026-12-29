@@ -15,7 +15,7 @@ import type { LicenseReason } from "./license-state.ts";
  * - `fingerprintUnavailable`: The hardware ID of the device cannot be read.
  * - `invalidLicenseFile`: The policy uses another algorithm than the plugin, or the license file is damaged.
  * - `licenseFileExpired`: The lifetime of the license file has ended. Ask the user to connect to the internet.
- * - `clockMovedBack`: The clock of the device is earlier than a time that the app has already seen.
+ * - `clockMovedBack`: The clock of the device is earlier than a time that the app has already read.
  * - `storageUnavailable`: The stored license cannot be read, written or deleted.
  */
 export type SeatifyErrorCode =

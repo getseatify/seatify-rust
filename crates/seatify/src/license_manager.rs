@@ -104,7 +104,7 @@ pub struct ImportLicenseRequest {
     /// The user of the earlier claim. Set it when the policy binds users.
     pub user: Option<LicenseUser>,
 
-    /// The latest time that the application has seen. Leave it out when the application has not stored one.
+    /// The latest time that the application has read. Leave it out when the application has not stored one.
     pub latest_seen_at: Option<OffsetDateTime>,
 }
 
@@ -126,7 +126,7 @@ impl ImportLicenseRequest {
         self
     }
 
-    /// Sets the latest time that the application has seen.
+    /// Sets the latest time that the application has read.
     #[must_use]
     pub fn latest_seen_at(mut self, latest_seen_at: OffsetDateTime) -> Self {
         self.latest_seen_at = Some(latest_seen_at);
@@ -274,7 +274,7 @@ impl LicenseManager {
         self.shown.trial_start_pending()
     }
 
-    /// Loads the stored license and decides the state. The manager then keeps the license valid in the background
+    /// Loads the stored license and sets the state. The manager then keeps the license valid in the background
     /// until [`stop`](Self::stop).
     ///
     /// A valid license file grants access without waiting for the network. The manager then validates the license in

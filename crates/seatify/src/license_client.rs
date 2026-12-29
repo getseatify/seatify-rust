@@ -104,7 +104,7 @@ impl LicenseClient {
 
     /// Claims the license for the user and the device.
     ///
-    /// The policy of the license decides what the claim binds. A claim can take a seat for the user, bind the
+    /// The policy of the license defines what the claim binds. A claim can take a seat for the user, bind the
     /// device, or both. The License API ignores a user or a device that the policy does not bind, so the
     /// application can send both in every claim.
     ///

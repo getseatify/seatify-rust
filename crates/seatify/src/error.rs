@@ -119,7 +119,7 @@ pub enum Error {
         expires_at: OffsetDateTime,
     },
 
-    /// The clock of the device is earlier than a time that the application has already seen.
+    /// The clock of the device is earlier than a time that the application has already read.
     #[error("the clock of this device is earlier than {latest_seen_at}, which was already seen")]
     ClockMovedBack {
         /// The latest time that is known. It is the issue time of the license file when the file is newer
