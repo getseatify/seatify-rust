@@ -24,7 +24,7 @@ pub struct UpdateRequest {
     /// only with a license key. A fingerprint with characters other than printable ASCII is not sent.
     pub device: Option<Device>,
 
-    /// The channel that the check uses. The check sees this channel and every more stable channel. The default
+    /// The channel that the check uses. The check covers this channel and every more stable channel. The default
     /// is the channel of `version`.
     pub channel: Option<ReleaseChannel>,
 
@@ -232,8 +232,8 @@ pub struct Artifact {
 open_enum! {
     /// The channel of a release.
     ///
-    /// An update check sees its channel and every more stable channel. The channel [`Dev`](Self::Dev) sees only
-    /// dev releases.
+    /// An update check covers its channel and every more stable channel. The channel [`Dev`](Self::Dev) contains
+    /// only dev releases.
     ReleaseChannel {
         /// Releases without a pre-release part, such as 2.1.0.
         Stable = "stable",

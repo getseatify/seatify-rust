@@ -14,9 +14,8 @@ macro_rules! open_enum {
         pub enum $name {
             $($(#[$variant_attribute])* $variant,)+
 
-            /// A value that this version of the SDK does not know. It has the text that the API sent. A later
-            /// version can have a variant for the value, so compare the text of `as_str` instead of this
-            /// variant.
+            /// A value that is not in this version of the SDK. It has the text that the API sent. A later version
+            /// can have a variant for the value, so compare the text of `as_str` instead of this variant.
             Unknown(String),
         }
 

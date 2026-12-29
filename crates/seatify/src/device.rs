@@ -37,9 +37,9 @@ impl Device {
     /// Reads the device that the application runs on. A client uses this device when the application sets
     /// no other device. The result has no hostname.
     ///
-    /// The fingerprint is the SHA-256 of the hardware ID in lower-case hex. The hardware ID never leaves
-    /// the device. Every application that uses a Seatify SDK on one device sends the same fingerprint, so
-    /// all products of a vendor see one device.
+    /// The fingerprint is the SHA-256 of the hardware ID in lower-case hex. The hardware ID never leaves the
+    /// device. Every application that uses a Seatify SDK on one device sends the same fingerprint, so the device
+    /// is the same for all products of a vendor.
     ///
     /// - On macOS, the hardware ID is the hardware UUID of the Mac.
     /// - On Windows, it is the `MachineGuid` of the registry.
